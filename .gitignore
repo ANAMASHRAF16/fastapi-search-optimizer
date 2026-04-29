@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+lambda/build/
+lambda/lambda_package.zip
+PR_DESCRIPTION.md
